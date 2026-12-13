@@ -1,4 +1,4 @@
-# UploadSmith
+<h1 align="center">UploadSmith</h1>
 
 Purpose-built upload request mutations for Caido, right where you test.
 
@@ -6,7 +6,7 @@ UploadSmith helps bug bounty hunters and penetration testers quickly mutate uplo
 
 > UploadSmith is local-only. It does not send requests, run active scans, use telemetry, or call external services.
 
-## Key Features
+## Key features
 
 - Context-menu helpers for upload request testing
 - Content-Type presets such as `image/jpeg`, `image/png`, `image/svg+xml`, `application/pdf`, and `application/octet-stream`
@@ -55,7 +55,7 @@ The selected value becomes:
 Content-Type: image/jpeg
 ```
 
-## Magic Byte Prepend
+## Magic byte prepend
 
 Use `Prepend:*` when you want to keep the selected file body and add a magic byte prefix before it.
 
@@ -71,7 +71,7 @@ Example flow:
 
 `Magic Byte:*` replaces the selection. `Prepend:*` preserves the selection and prefixes it.
 
-## Preset Management
+## Preset management
 
 Open the UploadSmith sidebar page to manage presets.
 
@@ -83,7 +83,7 @@ Open the UploadSmith sidebar page to manage presets.
 
 Caido does not currently expose runtime unregister/reorder APIs for context-menu commands. After changing context-menu selections, reload Caido so UploadSmith can rebuild the menu in category order.
 
-## Import / Export JSON
+## Import / export JSON
 
 Use `Export JSON` to share custom presets and context-menu selections. Use `Import JSON` to load them into another Caido workspace.
 
@@ -139,6 +139,7 @@ Extension
 Magic Byte
 ```
 
+<!--
 ## Screenshots
 
 Screenshots can be added here before publishing to the Caido store:
@@ -147,6 +148,7 @@ Screenshots can be added here before publishing to the Caido store:
 2. UploadSmith preset library
 3. Custom preset and context-menu checkbox
 4. Import/export controls
+-->
 
 ## Development
 
@@ -168,7 +170,7 @@ The installable package is generated at:
 dist/plugin_package.zip
 ```
 
-## Privacy and Safety
+## Privacy and safety
 
 - No telemetry
 - No external services
